@@ -1,34 +1,45 @@
 :root {
---green: #00FF00;
---white: #FFFFFF;
---black: #000000;
+    --green: #00FF00;
+    --white: #FFFFFF;
+    --black: #000000;
 }
+
 body { 
     background: var(--bg);
     color: var(--fontColor);
     font-family: monospace;
 }
+
 ul {
     font-family: Helvetica;
 }
+
 li { 
     list-style: circle;
 }
+
 .list {
     list-style: square;
 }
+
 #msg {
     font-family: monospace;
 }
+
+/* Tema claro */
 .light-theme {
---bg: var(--green);
---fontColor: var(--black);
---btnBg: var((--black))
---btnfontcolor: var()
+    --bg: var(--green);
+    --fontColor: var(--black);
+    --btnBg: var(--black);
+    --btnfontcolor: var(--white);
 }
+
+/* Tema escuro */
 .dark-theme { 
---bg: var(--black);
---fontColor: var(--green);
+    --bg: var(--black);
+    --fontColor: var(--green);
+    --btnBg: var(--white);
+    --btnfontcolor: var(--black);
 }
 
 .btn { 
@@ -41,5 +52,4 @@ li {
     width: 50px;
     border-radius: 50%;
     border: none;
-
 }
